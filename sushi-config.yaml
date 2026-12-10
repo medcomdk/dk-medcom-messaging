@@ -2,6 +2,7 @@ id: medcom.fhir.dk.messaging
 canonical: http://medcomfhir.dk/ig/messaging
 name: DK MedCom Messaging
 title: DK MedCom Messaging
+# test af review // RUN
 description: This IG includes messaging profiles defined by MedCom. These profiles are used in messagebased communication.
 status: active
 version: 4.0.3
